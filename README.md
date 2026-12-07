@@ -12,7 +12,6 @@ PDS-Net/
 │   └── pdsnet_openpit.py
 ├── models/
 │   ├── __init__.py
-│   ├── log_hrnet.py
 │   └── pds_head.py
 └── tools/
     ├── train.py
